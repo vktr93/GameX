@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (CRITICAL)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Expo specific
+.expo/
+dist/
+web-build/
